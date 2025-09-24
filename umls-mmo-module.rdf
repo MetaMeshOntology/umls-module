@@ -21,8 +21,8 @@
         <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-08</dcterms:created>
-        <dcterms:modified>2025-09-13</dcterms:modified>
-        <dcterms:hasVersion>0.1.0</dcterms:hasVersion>
+        <dcterms:modified>2025-09-24</dcterms:modified>
+        <dcterms:hasVersion>0.1.1</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
         <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
@@ -34,7 +34,7 @@
             This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.0</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.1.1</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -54,8 +54,8 @@
         </rdfs:comment>
         <mmo:hasDomain>neuropsychological assessments and cognitive tests</mmo:hasDomain>
         <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
-        <mmo:scope>specific</mmo:scope>
-        <mmo:useCase>Integration of UMLS concepts into the MMO</mmo:useCase>
+        <mmo:hasScope>specific</mmo:hasScope>
+        <mmo:hasUseCase>Integration of UMLS concepts into the MMO</mmo:hasUseCase>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0589053"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0589055"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C2718024"/>
@@ -70,7 +70,7 @@
         <rdfs:comment>Task requiring backward recall of number sequences, used to assess working memory and mental manipulation.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0561740"/>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C1287396"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/PsychologicalDisposition"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010043"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
@@ -88,7 +88,7 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0450973"/>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451053"/>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4505057"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/PsychologicalDisposition"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010055"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
@@ -104,7 +104,7 @@
         <rdfs:label>Stroop Test</rdfs:label>
         <rdfs:comment>Neurocognitive task measuring response inhibition by naming ink color of incongruent color words.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/PsychologicalDisposition"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010081"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
@@ -120,7 +120,7 @@
         <rdfs:label>TMT part A</rdfs:label>
         <rdfs:comment>Test where individuals rapidly connect numbered circles in order, used to assess visual-motor tracking.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0040604"/>    
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/PsychologicalDisposition"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010032"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
@@ -141,7 +141,7 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4064255"/> 
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0935529"/> 
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>       
-        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf/PsychologicalDisposition"/>
+        <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010036"/>
         <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
