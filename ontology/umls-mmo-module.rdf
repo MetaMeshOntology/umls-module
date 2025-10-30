@@ -9,23 +9,26 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
     xmlns:umls="https://uts.nlm.nih.gov/uts/umls/concept/"
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-    xmlns:obo="http://purl.obolibrary.org/obo/"
     xmlns:mmo="http://purl.org/mit/mmo#">
 
     <!-- Metadata block describing the UMLS ontology module and its publication details. -->    
     <!-- Contains versioning, licensing, authorship and rights declarations. -->
     <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/umls">
-        <obo:IAO_0000115 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
         <dc:title>UMLS Ontology Module for Meta Mesh Ontology</dc:title>
+        <dc:description xml:lang="en">
+            This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology.
+            It supports reasoning-compatible classification while preserving original semantic context.
+        </dc:description>
+        <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>UMLS Ontology Module for Meta Mesh Ontology</dcterms:title>
         <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-08</dcterms:created>
-        <dcterms:modified>2025-10-09</dcterms:modified>
-        <dcterms:hasVersion>0.1.2</dcterms:hasVersion>
+        <dcterms:modified>2025-10-30</dcterms:modified>
+        <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
-        <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
-        <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
+        <dcterms:issued>2025-10-30</dcterms:issued>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
         <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
         <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
@@ -34,7 +37,7 @@
             This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.2</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -42,18 +45,20 @@
     <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
         <foaf:name>Dr. Rogério Blitz</foaf:name>
     </foaf:Person>
+    <rdf:Description rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+    </rdf:Description>
 
     <!-- Declares the UMLS integration as a formal MMO ontology module. -->
     <!-- Enables modular reuse and refinement of neuropsychological test concepts. -->
-    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/umls">
+    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/umls#Module">
         <rdfs:label>Unified Medical Language System Integration Module</rdfs:label>
         <rdfs:comment>
             This module references UMLS concepts using stable UTS identifiers
             (https://uts.nlm.nih.gov/uts/umls/concept/...), instead of the deprecated
             identifiers.org URI pattern, which no longer resolves reliably.
         </rdfs:comment>
-        <mmo:hasDomain>neuropsychological assessments and cognitive tests</mmo:hasDomain>
-        <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
         <mmo:hasScope>specific</mmo:hasScope>
         <mmo:hasUseCase>Integration of UMLS concepts into the MMO</mmo:hasUseCase>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0589053"/>
@@ -62,6 +67,9 @@
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C4063946"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0451592"/>
     </mmo:OntologyModule>
+    <rdf:Description rdf:about="http://purl.org/mit/mmo/modules/umls#Module">
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+    </rdf:Description>
 
     <!-- Measures working memory and executive control by recalling digit sequences in reverse. -->
     <!-- Common subtest in intelligence and attention assessments. -->
@@ -72,10 +80,10 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C1287396"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010043"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
         <dcterms:source>UMLS Concept C0589053</dcterms:source>
-        <owl:equivalentClass rdf:resource="umls:C0589053"/>
+        <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589053"/>
         <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010043"/>
         <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589053"/>
     </owl:Class>
@@ -90,10 +98,10 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4505057"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010055"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
         <dcterms:source>UMLS Concept C0589055</dcterms:source>
-        <owl:equivalentClass rdf:resource="umls:C0589055"/>
+        <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589055"/>
         <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010055"/>
         <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589055"/>
     </owl:Class>
@@ -106,10 +114,10 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010081"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
         <dcterms:source>UMLS Concept C2718024</dcterms:source>
-        <owl:equivalentClass rdf:resource="umls:C2718024"/>
+        <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C2718024"/>
         <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010081"/>
         <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C2718024"/>
     </owl:Class>
@@ -122,10 +130,10 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0040604"/>    
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010032"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
         <dcterms:source>UMLS Concept C4063946</dcterms:source>
-        <owl:equivalentClass rdf:resource="umls:C4063946"/>
+        <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4063946"/>
         <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010032"/>
         <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4063946"/>
     </owl:Class>
@@ -143,10 +151,10 @@
         <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>       
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
         <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010036"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
         <mmo:hasSource>UMLS</mmo:hasSource>
         <dcterms:source>UMLS Concept C0451592</dcterms:source>
-        <owl:equivalentClass rdf:resource="umls:C0451592"/>
+        <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451592"/>
         <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010036"/>
         <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451592"/>
     </owl:Class>
