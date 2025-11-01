@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:mmo="http://purl.org/mit/mmo#" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:owl="http://www.w3.org/2002/07/owl#">
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/umls">
+    <dc:title>UMLS Ontology Module for Meta Mesh Ontology</dc:title>
+    <dc:description xml:lang="en">This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title>UMLS Ontology Module for Meta Mesh Ontology</dcterms:title>
+    <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
+    <dcterms:creator>
+      <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <foaf:name>Dr. Rogério Blitz</foaf:name>
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+      </foaf:Person>
+    </dcterms:creator>
+    <dcterms:created>2025-05-08</dcterms:created>
+    <dcterms:modified>2025-10-30</dcterms:modified>
+    <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
+    <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/umls"/>
+    <dcterms:issued>2025-10-30</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
+    <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
+    <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
+    <rdfs:label>UMLS Ontology Module</rdfs:label>
+    <rdfs:comment>This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context.</rdfs:comment>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
+    <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
+  </owl:Ontology>
+  <owl:Ontology rdf:about="http://purl.org/mit/mmo/cdf">
+    <dc:title xml:lang="en">Meta Mesh Ontology - Core Domain Framework</dc:title>
+    <dc:description xml:lang="en">Defines the Core Domain Framework (CDF) module of the Meta Mesh Ontology (MMO), which provides top-level domain anchors for integrating heterogeneous knowledge systems.</dc:description>
+    <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+  </owl:Ontology>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/umls#C0589055">
+    <rdfs:label>California Verbal Learning Test</rdfs:label>
+    <rdfs:comment>Multi-trial verbal memory test assessing encoding, storage, and retrieval of word lists.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0450973"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451053"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4505057"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010055"/>
+    <mmo:isPartOfModule>
+      <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/umls#Module">
+        <rdfs:label>Unified Medical Language System Integration Module</rdfs:label>
+        <rdfs:comment>This module references UMLS concepts using stable UTS identifiers (https://uts.nlm.nih.gov/uts/umls/concept/...), instead of the deprecated identifiers.org URI pattern, which no longer resolves reliably.</rdfs:comment>
+        <mmo:hasScope>specific</mmo:hasScope>
+        <mmo:hasUseCase>Integration of UMLS concepts into the MMO</mmo:hasUseCase>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0589053"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0589055"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C2718024"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C4063946"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/umls#C0451592"/>
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+      </mmo:OntologyModule>
+    </mmo:isPartOfModule>
+    <mmo:hasSource>UMLS</mmo:hasSource>
+    <dcterms:source>UMLS Concept C0589055</dcterms:source>
+    <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589055"/>
+    <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010055"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/umls#C4063946">
+    <rdfs:label>TMT part A</rdfs:label>
+    <rdfs:comment>Test where individuals rapidly connect numbered circles in order, used to assess visual-motor tracking.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0040604"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010032"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
+    <mmo:hasSource>UMLS</mmo:hasSource>
+    <dcterms:source>UMLS Concept C4063946</dcterms:source>
+    <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4063946"/>
+    <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010032"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/umls#C2718024">
+    <rdfs:label>Stroop Test</rdfs:label>
+    <rdfs:comment>Neurocognitive task measuring response inhibition by naming ink color of incongruent color words.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010081"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
+    <mmo:hasSource>UMLS</mmo:hasSource>
+    <dcterms:source>UMLS Concept C2718024</dcterms:source>
+    <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C2718024"/>
+    <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010081"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/umls#C0589053">
+    <rdfs:label>Digit span reverse</rdfs:label>
+    <rdfs:comment>Task requiring backward recall of number sequences, used to assess working memory and mental manipulation.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0561740"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C1287396"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010043"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
+    <mmo:hasSource>UMLS</mmo:hasSource>
+    <dcterms:source>UMLS Concept C0589053</dcterms:source>
+    <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0589053"/>
+    <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010043"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/mit/mmo/modules/umls#C0451592">
+    <rdfs:label>Wisconsin Card Sorting Test</rdfs:label>
+    <rdfs:comment>Task that assesses set shifting and abstract thinking by requiring classification of cards by changing rules.</rdfs:comment>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0935514"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0450973"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451553"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C4064255"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0935529"/>
+    <mmo:hasExternalParent rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0027902"/>
+    <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#PsychologicalDisposition"/>
+    <mmo:isMappedTo rdf:resource="http://purl.obolibrary.org/obo/NPT_0010036"/>
+    <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/umls#Module"/>
+    <mmo:hasSource>UMLS</mmo:hasSource>
+    <dcterms:source>UMLS Concept C0451592</dcterms:source>
+    <skos:exactMatch rdf:resource="https://uts.nlm.nih.gov/uts/umls/concept/C0451592"/>
+    <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/NPT_0010036"/>
+  </owl:Class>
+</rdf:RDF>

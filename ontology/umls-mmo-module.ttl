@@ -1,0 +1,125 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+@prefix mmo: <http://purl.org/mit/mmo#> .
+
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+@prefix umls: <https://uts.nlm.nih.gov/uts/umls/concept/> .
+
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://purl.org/mit/mmo/modules/umls> a owl:Ontology ;
+    rdfs:label "UMLS Ontology Module" ;
+ dc:description "This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context."@en ;
+ dc:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dc:title "UMLS Ontology Module for Meta Mesh Ontology" ;
+ dcterms:contributor "Dr. Rogério Blitz" ;
+ dcterms:created "2025-05-08" ;
+ dcterms:creator <https://orcid.org/0000-0002-4505-4593> ;
+ dcterms:hasVersion "1.0.0" ;
+ dcterms:isVersionOf <http://purl.org/mit/mmo/modules/umls> ;
+ dcterms:issued "2025-10-30" ;
+ dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dcterms:modified "2025-10-30" ;
+ dcterms:publisher "Dr. Rogério Blitz" ;
+ dcterms:rights "This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)." ;
+ dcterms:rightsHolder "Dr. Rogério Blitz" ;
+ dcterms:title "UMLS Ontology Module for Meta Mesh Ontology" ;
+    rdfs:comment "This module integrates selected concepts from the UMLS ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context." ;
+    owl:versionInfo "1.0.0"^^xsd:string ;
+    skos:changeNote <https://www.w3.org/2009/08/skos-reference/skos.html> .
+
+<http://purl.org/mit/mmo/modules/umls#C0451592> a owl:Class ;
+    rdfs:label "Wisconsin Card Sorting Test" ;
+ dcterms:source "UMLS Concept C0451592" ;
+    mmo:hasExternalParent umls:C0027902 ,
+ umls:C0450973 ,
+ umls:C0451553 ,
+ umls:C0935514 ,
+ umls:C0935529 ,
+ umls:C4064255 ;
+    mmo:hasSource "UMLS" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#PsychologicalDisposition> ;
+    mmo:isMappedTo obo:NPT_0010036 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/umls#Module> ;
+    rdfs:comment "Task that assesses set shifting and abstract thinking by requiring classification of cards by changing rules." ;
+    skos:closeMatch obo:NPT_0010036 ;
+    skos:exactMatch umls:C0451592 .
+
+<http://purl.org/mit/mmo/modules/umls#C0589053> a owl:Class ;
+    rdfs:label "Digit span reverse" ;
+ dcterms:source "UMLS Concept C0589053" ;
+    mmo:hasExternalParent umls:C0561740 ,
+ umls:C1287396 ;
+    mmo:hasSource "UMLS" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#PsychologicalDisposition> ;
+    mmo:isMappedTo obo:NPT_0010043 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/umls#Module> ;
+    rdfs:comment "Task requiring backward recall of number sequences , used to assess working memory and mental manipulation." ;
+    skos:closeMatch obo:NPT_0010043 ;
+    skos:exactMatch umls:C0589053 .
+
+<http://purl.org/mit/mmo/modules/umls#C0589055> a owl:Class ;
+    rdfs:label "California Verbal Learning Test" ;
+ dcterms:source "UMLS Concept C0589055" ;
+    mmo:hasExternalParent umls:C0450973 ,
+ umls:C0451053 ,
+ umls:C4505057 ;
+    mmo:hasSource "UMLS" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#PsychologicalDisposition> ;
+    mmo:isMappedTo obo:NPT_0010055 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/umls#Module> ;
+    rdfs:comment "Multi-trial verbal memory test assessing encoding , storage , and retrieval of word lists." ;
+    skos:closeMatch obo:NPT_0010055 ;
+    skos:exactMatch umls:C0589055 .
+
+<http://purl.org/mit/mmo/modules/umls#C2718024> a owl:Class ;
+    rdfs:label "Stroop Test" ;
+ dcterms:source "UMLS Concept C2718024" ;
+    mmo:hasExternalParent umls:C0027902 ;
+    mmo:hasSource "UMLS" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#PsychologicalDisposition> ;
+    mmo:isMappedTo obo:NPT_0010081 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/umls#Module> ;
+    rdfs:comment "Neurocognitive task measuring response inhibition by naming ink color of incongruent color words." ;
+    skos:closeMatch obo:NPT_0010081 ;
+    skos:exactMatch umls:C2718024 .
+
+<http://purl.org/mit/mmo/modules/umls#C4063946> a owl:Class ;
+    rdfs:label "TMT part A" ;
+ dcterms:source "UMLS Concept C4063946" ;
+    mmo:hasExternalParent umls:C0040604 ;
+    mmo:hasSource "UMLS" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#PsychologicalDisposition> ;
+    mmo:isMappedTo obo:NPT_0010032 ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/umls#Module> ;
+    rdfs:comment "Test where individuals rapidly connect numbered circles in order , used to assess visual-motor tracking." ;
+    skos:closeMatch obo:NPT_0010032 ;
+    skos:exactMatch umls:C4063946 .
+
+<https://orcid.org/0000-0002-4505-4593> a foaf:Person ;
+    rdfs:label "Dr. Rogério Blitz"@en ;
+    rdfs:comment "Ontology creator identified via ORCID."@en ;
+ foaf:name "Dr. Rogério Blitz" .
+
+<http://purl.org/mit/mmo/modules/umls#Module> a mmo:OntologyModule ;
+    rdfs:label "Unified Medical Language System Integration Module" ;
+    mmo:definesClass <http://purl.org/mit/mmo/modules/umls#C0451592> ,
+ <http://purl.org/mit/mmo/modules/umls#C0589053> ,
+ <http://purl.org/mit/mmo/modules/umls#C0589055> ,
+ <http://purl.org/mit/mmo/modules/umls#C2718024> ,
+ <http://purl.org/mit/mmo/modules/umls#C4063946> ;
+    mmo:hasScope "specific" ;
+    mmo:hasUseCase "Integration of UMLS concepts into the MMO" ;
+    mmo:isBFOCompliant "true" ;
+    rdfs:comment "This module references UMLS concepts using stable UTS identifiers (https://uts.nlm.nih.gov/uts/umls/concept/...) , instead of the deprecated identifiers.org URI pattern , which no longer resolves reliably." .
